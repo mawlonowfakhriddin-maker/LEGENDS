@@ -1,0 +1,6 @@
+{
+  "name": "Futbol Atlasi — Tarix Kitobi va 3D Stadionlar",
+  "description": "Futbol tarixi kitobi, Barselona, Real Madrid, Ispaniya, Fransiya va futbol afsonalari hamda Santyago Bernabeu stadioniga 3D virtual sayohat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
