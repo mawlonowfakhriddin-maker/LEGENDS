@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
-    "build": "vite build",
-    "build:render": "npm run build && esbuild server.ts --bundle --platform=node --format=esm --packages=external --outfile=dist-server/server.mjs",
+    "build": "vite build && esbuild server.ts --bundle --platform=node --format=esm --packages=external --outfile=dist-server/server.mjs",
+    "build:render": "npm run build",
     "start": "node dist-server/server.mjs",
     "preview": "vite preview --host 0.0.0.0 --port ${PORT:-3000}",
     "clean": "rm -rf dist dist-server server.js",
