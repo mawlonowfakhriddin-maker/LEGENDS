@@ -2,7 +2,7 @@
 set -euo pipefail
 
 echo "Installing dependencies..."
-npm install --include=dev
+npm install --include=dev --legacy-peer-deps
 
 echo "Typechecking..."
 npm run lint
